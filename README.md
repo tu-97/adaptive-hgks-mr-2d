@@ -1,5 +1,6 @@
 # Adaptive high-order gas-kinetic scheme on multiresolution grids (2-D)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25051752.svg)](https://doi.org/10.5281/zenodo.25051752)
 Source code, input files and post-processing scripts of the paper "High-Order Gas-Kinetic Scheme on Harten
 Multiresolution Adaptive Grids for Compressible Viscous Flows" (Q. Tu, M. Wu, G. Xiang): the coupling of the
 two-stage fourth-order gas-kinetic scheme (HGKS) with dynamically adapted Harten multiresolution (MR) grids and
@@ -19,8 +20,7 @@ gks2d-str (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). Parallel runs 
   An MR adaptation repeats marking and grading until the mesh stops changing.
 * The run record `<run>.json` lists counters of the adaptation; `lohner_parent_missing` must be 0.
 
-License: GPL-3.0-or-later ([LICENSE](LICENSE)). Citation: [CITATION.cff](CITATION.cff) (article and archive
-DOI to be added on publication).
+License: GPL-3.0-or-later (LICENSE). Citation: CITATION.cff (Zenodo archive:https://doi.org/10.5281/zenodo.25051752; article DOI to be added on publication).
 
 ## Contents
 

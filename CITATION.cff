@@ -16,7 +16,7 @@ authors:
     affiliation: "School of Mechanics and Transportation Engineering, Northwestern Polytechnical University, Xi'an 710129, China"
 repository-code: "https://github.com/tu-97/adaptive-hgks-mr-2d"
 # Uncomment and fill after Zenodo archive publication:
-# doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.25051752"
 preferred-citation:
   type: article
   title: "High-Order Gas-Kinetic Scheme on Harten Multiresolution Adaptive Grids for Compressible Viscous Flows"

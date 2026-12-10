@@ -1,6 +1,7 @@
 # Adaptive high-order gas-kinetic scheme on multiresolution grids (2-D)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25051752.svg)](https://doi.org/10.5281/zenodo.25051752)
+
 Source code, input files and post-processing scripts of the paper "High-Order Gas-Kinetic Scheme on Harten
 Multiresolution Adaptive Grids for Compressible Viscous Flows" (Q. Tu, M. Wu, G. Xiang): the coupling of the
 two-stage fourth-order gas-kinetic scheme (HGKS) with dynamically adapted Harten multiresolution (MR) grids and

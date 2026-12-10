@@ -1,0 +1,7 @@
+# riemann / rm_u800_g2
+case = riemann
+finest_cells = 800
+levels = 0
+criterion = uniform
+gauss_points = 2
+max_steps = 0

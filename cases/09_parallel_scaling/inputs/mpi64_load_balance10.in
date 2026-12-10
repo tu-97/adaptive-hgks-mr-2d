@@ -1,0 +1,9 @@
+# scaling / scaling_np64_lb10
+case = shear
+finest_cells = 512
+levels = 4
+criterion = mr
+tolerance = 1e-4
+adapt_every = 10
+max_steps = 3000
+load_balance_every = 10

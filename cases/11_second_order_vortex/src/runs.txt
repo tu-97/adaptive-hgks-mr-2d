@@ -1,0 +1,16 @@
+# scheme N CFL   (scheme 2 = second-order GKS, 5 = HGKS); uniform-grid gks2d-str reference runs of VERIFY.sh
+2 16 0.5
+2 32 0.5
+2 64 0.5
+2 128 0.5
+2 256 0.5
+2 512 0.5
+5 16 0.5
+5 24 0.5
+5 32 0.5
+5 48 0.5
+5 64 0.5
+5 96 0.5
+5 128 0.5
+5 192 0.5
+5 256 0.5

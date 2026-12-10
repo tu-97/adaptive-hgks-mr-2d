@@ -1,0 +1,17 @@
+file	bytes	contents	paper items	produced on
+runs_01_vortex_accuracy.tar	210964480	81 runs of cases/01_vortex_accuracy	Table 2; Fig. 4a; Sect. 3.2	Hygon C86 7285 nodes, 32 OpenMP threads
+runs_02_conservation.tar	15319040	22 runs of cases/02_conservation	Table 3; Fig. 5	Hygon C86 7285 nodes, 32 OpenMP threads
+runs_03_riemann.tar	268646400	10 runs of cases/03_riemann (reference uniform_1600)	Table 4 (Riemann rows); Figs. 6, 7	Hygon C86 7285 nodes, 32 OpenMP threads (uniform_1600: 64)
+runs_04_double_mach.tar	134328320	12 runs of cases/04_double_mach	Table 4 (double-Mach rows); Table 5; Figs. 8, 9	uniform_*, mr_*, limited_mr_1920_eps1e-4: Hygon C86 7285 nodes, 32 OpenMP threads; *_lb10, limited_uniform_1920: one Hygon C86 7185 node, 32 MPI processes, load balancing every 10 adaptations
+runs_05_shock_tube_re200.tar	36055040	5 runs of cases/05_shock_tube_re200 and the t = 0.25, 0.5, 0.75 snapshots of mr_800_eps1e-4	Table 6 (shock-tube rows); Figs. 10-12, 18a	Hygon C86 7285 nodes, 32 OpenMP threads (1600 x 800: 32 MPI processes)
+runs_06_shock_tube_re1000.tar	217968640	21 runs of cases/06_shock_tube_re1000	Table 7 (Re = 1000 rows); Fig. 13; Sect. 4.3	*_mpi32: one Hygon C86 7185 node, 32 MPI processes, load balancing every 10 adaptations; *_omp32: Hygon C86 7285 nodes, 32 OpenMP threads; uniform_1600_mpi64: Hygon C86 7285 nodes, 64 MPI processes
+runs_07_double_shear_layer.tar	70594560	8 runs of cases/07_double_shear_layer	Table 6 (shear-layer rows); Figs. 14, 18b	Hygon C86 7285 nodes, 32 MPI processes
+runs_08_indicator_comparison.tar	255518720	60 runs of cases/08_indicator_comparison	Table 7 (Re = 200 and shear-layer rows); Figs. 15-17; Sect. 4.5	one Hygon C86 7185 node, 32 MPI processes, load balancing every 10 adaptations
+runs_09_parallel_scaling.tar	22056960	10 runs of cases/09_parallel_scaling	Fig. 19; Sect. 4.7	Hygon C86 7285 nodes, 1-128 MPI processes
+references_re200_n3201.tar	245995520	OpenCFD-SC, Re = 200, 3201 x 1601 nodes, t = 1	Et of Table 6; Figs. 11, 12, 16, 18a	OpenCFD-SC
+references_re200_n1601.tar	61562880	OpenCFD-SC, Re = 200, 1601 x 801 nodes, t = 1	reference convergence, Sect. 4.3	OpenCFD-SC
+references_re200_n801.tar	15421440	OpenCFD-SC, Re = 200, 801 x 401 nodes, t = 1	reference convergence, Sect. 4.3	OpenCFD-SC
+references_re1000_n6401.tar	983511040	OpenCFD-SC, Re = 1000, 6401 x 3201 nodes, t = 1	Et at Re = 1000, Sect. 4.3	OpenCFD-SC
+references_re1000_n3201.tar	245995520	OpenCFD-SC, Re = 1000, 3201 x 1601 nodes, t = 1	reference convergence, Sect. 4.3	OpenCFD-SC
+references_re1000_n1601.tar	61562880	OpenCFD-SC, Re = 1000, 1601 x 801 nodes, t = 1	reference convergence, Sect. 4.3	OpenCFD-SC
+zhou_xu_liu_2018_wall_density_Re200.csv	685	bottom-wall density of Zhou, Xu & Liu (2018), Table I (also in data/)	Fig. 12; Sect. 4.3 (0.22%)	literature

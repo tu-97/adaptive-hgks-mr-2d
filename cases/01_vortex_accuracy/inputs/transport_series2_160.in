@@ -1,0 +1,8 @@
+# smooth_adaptive / acc_s2_160
+case = accuracy
+finest_cells = 160
+levels = 2
+criterion = mr
+tolerance = 9.77e-7
+adapt_every = 10
+max_steps = 0

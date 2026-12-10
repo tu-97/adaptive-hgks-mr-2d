@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article in Acta Mechanica Sinica."
+title: "Adaptive high-order gas-kinetic scheme on Harten multiresolution grids (2-D)"
+type: software
+version: "1.0.0"
+license: GPL-3.0-or-later
+authors:
+  - family-names: Tu
+    given-names: Qirong
+    affiliation: "School of Aeronautics, Northwestern Polytechnical University, Xi'an 710072, China"
+  - family-names: Wu
+    given-names: Mengjia
+    affiliation: "School of Mechanics and Transportation Engineering, Northwestern Polytechnical University, Xi'an 710129, China"
+  - family-names: Xiang
+    given-names: Gaoxiang
+    affiliation: "School of Mechanics and Transportation Engineering, Northwestern Polytechnical University, Xi'an 710129, China"
+repository-code: "https://github.com/tu-97/adaptive-hgks-mr-2d"
+# Uncomment and fill after Zenodo archive publication:
+# doi: "10.5281/zenodo.XXXXXXX"
+preferred-citation:
+  type: article
+  title: "High-Order Gas-Kinetic Scheme on Harten Multiresolution Adaptive Grids for Compressible Viscous Flows"
+  journal: "Acta Mechanica Sinica"
+  year: 2026
+  authors:
+    - family-names: Tu
+      given-names: Qirong
+    - family-names: Wu
+      given-names: Mengjia
+    - family-names: Xiang
+      given-names: Gaoxiang
+  # Uncomment and fill after journal publication:
+  # doi: "10.1007/s10409-XXX-XXXXX-X"

@@ -1,0 +1,9 @@
+# vst_re200_harten / vst200_h800_e3e-4
+case = shock_tube_re200
+finest_cells = 800
+levels = 3
+criterion = mr
+tolerance = 3e-4
+adapt_every = 10
+load_balance_every = 10
+max_steps = 0

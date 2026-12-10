@@ -1,0 +1,9 @@
+# Fig. 20 / o5_mr_N96_l2_e1e-05_a10
+case = vortex_liu
+finest_cells = 96
+order = 5
+levels = 2
+criterion = mr
+tolerance = 1e-05
+adapt_every = 10
+max_steps = 0

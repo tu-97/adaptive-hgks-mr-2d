@@ -1,0 +1,7 @@
+# dmr / dmr_h960_e1e-4
+case = dmr
+finest_cells = 960
+levels = 3
+criterion = mr
+tolerance = 1e-4
+max_steps = 0

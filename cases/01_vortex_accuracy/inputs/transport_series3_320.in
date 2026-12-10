@@ -1,0 +1,8 @@
+# smooth_adaptive / acc_s3_320
+case = accuracy
+finest_cells = 320
+levels = 2
+criterion = mr
+tolerance = 3.05e-12
+adapt_every = 10
+max_steps = 0

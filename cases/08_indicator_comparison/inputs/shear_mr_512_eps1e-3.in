@@ -1,0 +1,9 @@
+# Same input as 07_double_shear_layer/inputs/mr_512_eps1e-3.in; run here on the indicator-comparison node.
+case = shear
+finest_cells = 512
+levels = 4
+criterion = mr
+tolerance = 1e-3
+adapt_every = 10
+load_balance_every = 10
+max_steps = 0

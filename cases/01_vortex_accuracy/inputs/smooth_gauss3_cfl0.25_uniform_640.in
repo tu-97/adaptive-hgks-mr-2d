@@ -1,0 +1,8 @@
+# smooth / ac_g3_c0.25_l0
+case = accuracy
+finest_cells = 640
+levels = 0
+criterion = uniform
+cfl = 0.25
+gauss_points = 3
+max_steps = 0

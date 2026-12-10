@@ -1,0 +1,7 @@
+# Decaying diagonal shear wave, regime tube, uniform grid.
+case = shear_wave
+regime = tube
+finest_cells = 80
+levels = 0
+criterion = uniform
+max_steps = 0

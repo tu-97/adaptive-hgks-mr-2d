@@ -1,0 +1,8 @@
+# mr_1600_eps1e-5_mpi32
+case = shock_tube_re1000
+finest_cells = 1600
+levels = 4
+criterion = mr
+tolerance = 1e-5
+load_balance_every = 10
+max_steps = 0

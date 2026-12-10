@@ -1,0 +1,6 @@
+# dmr / dmr_u1920
+case = dmr
+finest_cells = 1920
+levels = 0
+criterion = uniform
+max_steps = 0

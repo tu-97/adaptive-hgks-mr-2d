@@ -1,0 +1,7 @@
+# Fig. 20 / o2_u_N32
+case = vortex_liu
+finest_cells = 32
+order = 2
+levels = 0
+criterion = uniform
+max_steps = 0

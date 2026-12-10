@@ -1,0 +1,8 @@
+# reflux_smooth / ac_m3_n80
+case = accuracy
+finest_cells = 80
+levels = 1
+criterion = uniform
+coarse_fine_correction = 3
+two_level_static = yes
+max_steps = 0

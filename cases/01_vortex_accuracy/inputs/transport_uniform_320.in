@@ -1,0 +1,6 @@
+# smooth_adaptive / acc_u_320
+case = accuracy
+finest_cells = 320
+levels = 0
+criterion = uniform
+max_steps = 0

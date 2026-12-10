@@ -1,0 +1,7 @@
+# Decaying diagonal shear wave, regime layer, uniform grid.
+case = shear_wave
+regime = layer
+finest_cells = 640
+levels = 0
+criterion = uniform
+max_steps = 0

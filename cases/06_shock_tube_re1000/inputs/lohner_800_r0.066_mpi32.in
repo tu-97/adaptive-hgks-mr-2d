@@ -1,0 +1,9 @@
+# vst / vst1000ps_l800_r0.066
+case = shock_tube_re1000
+finest_cells = 800
+levels = 3
+criterion = lohner
+lohner_threshold = 0.066
+buffer_cells = 2
+load_balance_every = 10
+max_steps = 0

@@ -1,0 +1,9 @@
+# Uniform 1920 x 480 grid with the settings of the limited adaptive runs (both limiters, CFL 0.25):
+# reference of Table 5 and of the last double-Mach row of Table 4.
+case = dmr
+finest_cells = 1920
+levels = 0
+criterion = uniform
+cfl = 0.25
+positivity_flux_limiter = yes
+max_steps = 0

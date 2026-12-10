@@ -1,0 +1,8 @@
+# vortex / vx_prod_N80_l2
+case = vortex
+finest_cells = 80
+levels = 2
+criterion = mr
+tolerance = 0.001
+vortex_scheme = prod
+max_steps = 0

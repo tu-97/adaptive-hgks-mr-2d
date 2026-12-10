@@ -1,0 +1,10 @@
+# Fig. 20 / o2c_mr_N256_l4_e1.56e-06_a10
+case = vortex_liu
+finest_cells = 256
+order = 2
+slope_limiter = none
+levels = 4
+criterion = mr
+tolerance = 1.56e-06
+adapt_every = 10
+max_steps = 0

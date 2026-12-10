@@ -1,0 +1,7 @@
+# Fig. 20 / o5_u_N48
+case = vortex_liu
+finest_cells = 48
+order = 5
+levels = 0
+criterion = uniform
+max_steps = 0

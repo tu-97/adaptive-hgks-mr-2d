@@ -1,0 +1,6 @@
+# reflux_vst / vs_u400
+case = shock_tube_re200
+finest_cells = 400
+levels = 0
+criterion = uniform
+max_steps = 0

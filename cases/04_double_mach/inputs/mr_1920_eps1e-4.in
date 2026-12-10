@@ -1,0 +1,7 @@
+# dmr / dmr_h1e-4
+case = dmr
+finest_cells = 1920
+levels = 4
+criterion = mr
+tolerance = 1e-4
+max_steps = 0

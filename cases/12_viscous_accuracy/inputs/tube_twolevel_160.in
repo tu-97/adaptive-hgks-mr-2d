@@ -1,0 +1,8 @@
+# Decaying diagonal shear wave, regime tube, static two-level grid (x < 0.5 one level coarser).
+case = shear_wave
+regime = tube
+finest_cells = 160
+levels = 1
+criterion = uniform
+two_level_static = yes
+max_steps = 0

@@ -1,0 +1,11 @@
+# vst / vst200ps_l800_r0.27
+case = shock_tube_re200
+finest_cells = 800
+levels = 3
+criterion = lohner
+lohner_threshold = 0.27
+lohner_variables = r
+buffer_cells = 2
+adapt_every = 10
+load_balance_every = 10
+max_steps = 0

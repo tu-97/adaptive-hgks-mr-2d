@@ -1,0 +1,11 @@
+# dmr_limited_lohner / dmr_ps_l0.6
+case = dmr
+finest_cells = 1920
+levels = 4
+criterion = lohner
+lohner_threshold = 0.6
+buffer_cells = 2
+cfl = 0.25
+positivity_flux_limiter = yes
+load_balance_every = 10
+max_steps = 0

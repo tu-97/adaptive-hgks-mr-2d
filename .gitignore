@@ -1,0 +1,23 @@
+# Build directories and locally installed dependencies
+build/
+build_mpi/
+build_verify/
+deps/
+samurai-install*/
+cases/*/build*/
+cases/*/deps/
+cases/*/*.log
+
+# Run and post-processing outputs
+cases/*/out/
+cases/*/out_verify/
+cases/*/out_archived/
+ARCHIVE/
+tables.csv
+
+# Python and editor artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+*.swp
+*.bak

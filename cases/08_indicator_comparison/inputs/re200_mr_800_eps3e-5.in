@@ -1,0 +1,9 @@
+# Same input as 05_shock_tube_re200/inputs/mr_800_eps3e-5.in; run here with 32 MPI processes for the indicator comparison.
+case = shock_tube_re200
+finest_cells = 800
+levels = 3
+criterion = mr
+tolerance = 3e-5
+adapt_every = 10
+load_balance_every = 10
+max_steps = 0

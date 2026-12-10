@@ -1,0 +1,9 @@
+# vst / vst1000_l1600_r0.066_omp
+case = shock_tube_re1000
+finest_cells = 1600
+levels = 4
+criterion = lohner
+lohner_threshold = 0.066
+buffer_cells = 2
+load_balance_every = 10
+max_steps = 0

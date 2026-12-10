@@ -1,0 +1,6 @@
+# shear_harten / sh_u1024
+case = shear
+finest_cells = 1024
+levels = 0
+criterion = uniform
+max_steps = 0

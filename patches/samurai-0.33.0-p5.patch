@@ -1,0 +1,41 @@
+--- samurai-main/include/samurai/algorithm/update_outer_ghost.hpp	2026-09-02 21:03:33.000000000 +0800
++++ samurai-main-p5/include/samurai/algorithm/update_outer_ghost.hpp	2026-09-16 09:21:58.000000000 +0800
+@@ -3,6 +3,8 @@
+ 
+ #pragma once
+ 
++#include <algorithm>
++
+ #include "../algorithm.hpp"
+ #include "../bc/apply_field_bc.hpp"
+ 
+@@ -338,7 +340,14 @@
+     template <class Field>
+     void update_outer_ghosts(std::size_t level, Field& field)
+     {
+-        static_assert(Field::mesh_t::config_t::prediction_stencil_radius <= 1);
++        // [p5 patch] Relaxed from <= 1 (samurai 0.33.0) so that a fifth-order MRA
++        // prediction stencil (radius 2) can be used.  Every quantity in this function
++        // is driven by max_stencil_radius or by the B.C. stencil size, not by the
++        // prediction radius; the only place the prediction radius enters is the number
++        // of coarse ghost layers that must carry the B.C. below the domain boundary so
++        // that the prediction of the fine boundary ghosts has its full stencil.
++        static_assert(Field::mesh_t::config_t::prediction_stencil_radius <= 2,
++                      "update_outer_ghosts implements prediction stencil radius 1 and 2");
+ 
+         constexpr std::size_t dim = Field::dim;
+ 
+@@ -399,6 +408,13 @@
+                             n_bc_ghosts = static_cast<int>(field.get_bc().front()->stencil_size()) / 2;
+                         }
+                         int max_coarse_layer = n_bc_ghosts % 2 == 0 ? n_bc_ghosts / 2 : (n_bc_ghosts + 1) / 2;
++                        // [p5 patch] With a prediction stencil of radius P, each fine boundary
++                        // ghost is predicted from P coarse cells on either side, so at least P
++                        // coarse ghost layers must carry the B.C.  For P = 1 the line above
++                        // already gives >= 1 whenever n_bc_ghosts >= 1, hence radius-1 meshes
++                        // keep exactly their previous behaviour.
++                        max_coarse_layer = std::max(max_coarse_layer,
++                                                    static_cast<int>(Field::mesh_t::config_t::prediction_stencil_radius));
+                         for (int layer = 1; layer <= max_coarse_layer; ++layer)
+                         {
+                             project_bc(level, direction, layer, field); // project from level+1 to level

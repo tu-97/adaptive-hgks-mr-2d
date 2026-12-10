@@ -1,0 +1,7 @@
+# vortex / vx_prod_N320_l0
+case = vortex
+finest_cells = 320
+levels = 0
+criterion = uniform
+vortex_scheme = prod
+max_steps = 0

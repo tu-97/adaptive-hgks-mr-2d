@@ -1,0 +1,8 @@
+# vortex / vx_smooth_N320_l2
+case = vortex
+finest_cells = 320
+levels = 2
+criterion = mr
+tolerance = 9.765625e-07
+vortex_scheme = smooth
+max_steps = 0

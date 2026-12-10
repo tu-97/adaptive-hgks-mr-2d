@@ -1,0 +1,11 @@
+# sh_lohner_controls / sh_nb_r0.7
+case = shear
+finest_cells = 512
+levels = 4
+criterion = lohner
+lohner_threshold = 0.7
+lohner_variables = u
+buffer_cells = 0
+adapt_every = 10
+load_balance_every = 10
+max_steps = 0

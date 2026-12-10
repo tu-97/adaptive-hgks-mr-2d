@@ -1,0 +1,10 @@
+# riemann / rm_limited_e1e-4
+case = riemann
+finest_cells = 800
+levels = 4
+criterion = mr
+tolerance = 1e-4
+adapt_every = 30
+cfl = 0.25
+positivity_flux_limiter = yes
+max_steps = 0

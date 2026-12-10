@@ -1,0 +1,10 @@
+# dmr_limited_harten / dmr_ps_h1e-3
+case = dmr
+finest_cells = 1920
+levels = 4
+criterion = mr
+tolerance = 1e-3
+cfl = 0.25
+positivity_flux_limiter = yes
+load_balance_every = 10
+max_steps = 0

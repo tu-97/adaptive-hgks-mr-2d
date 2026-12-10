@@ -1,0 +1,8 @@
+# vst / vst1000ps_h800_e3e-5
+case = shock_tube_re1000
+finest_cells = 800
+levels = 3
+criterion = mr
+tolerance = 3e-5
+load_balance_every = 10
+max_steps = 0

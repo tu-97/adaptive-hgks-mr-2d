@@ -1,0 +1,6 @@
+# vst_re1000_harten / vst1000_u800
+case = shock_tube_re1000
+finest_cells = 800
+levels = 0
+criterion = uniform
+max_steps = 0

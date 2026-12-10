@@ -1,0 +1,8 @@
+# riemann / rm_a800_e1e-5
+case = riemann
+finest_cells = 800
+levels = 4
+criterion = mr
+tolerance = 1e-5
+adapt_every = 30
+max_steps = 0

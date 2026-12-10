@@ -1,0 +1,6 @@
+# dmr / dmr_u960
+case = dmr
+finest_cells = 960
+levels = 0
+criterion = uniform
+max_steps = 0

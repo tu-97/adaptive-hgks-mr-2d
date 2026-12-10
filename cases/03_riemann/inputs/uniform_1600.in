@@ -1,0 +1,6 @@
+# riemann / rm_u1600
+case = riemann
+finest_cells = 1600
+levels = 0
+criterion = uniform
+max_steps = 0

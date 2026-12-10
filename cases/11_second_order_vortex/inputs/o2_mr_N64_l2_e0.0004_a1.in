@@ -1,0 +1,9 @@
+# Fig. 20 / o2_mr_N64_l2_e0.0004_a1
+case = vortex_liu
+finest_cells = 64
+order = 2
+levels = 2
+criterion = mr
+tolerance = 0.0004
+adapt_every = 1
+max_steps = 0

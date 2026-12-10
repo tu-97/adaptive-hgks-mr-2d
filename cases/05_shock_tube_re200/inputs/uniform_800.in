@@ -1,0 +1,7 @@
+# vst_re200_harten / vst200_u800
+case = shock_tube_re200
+finest_cells = 800
+levels = 0
+criterion = uniform
+adapt_every = 10
+max_steps = 0

@@ -1,0 +1,11 @@
+# Fig. 20 / o2c_lo_N512_l5_r0.2_a10
+case = vortex_liu
+finest_cells = 512
+order = 2
+slope_limiter = none
+levels = 5
+criterion = lohner
+lohner_threshold = 0.2
+buffer_cells = 2
+adapt_every = 10
+max_steps = 0

@@ -21,7 +21,7 @@ gks2d-str (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). Parallel runs 
   An MR adaptation repeats marking and grading until the mesh stops changing.
 * The run record `<run>.json` lists counters of the adaptation; `lohner_parent_missing` must be 0.
 
-License: GPL-3.0-or-later [(LICENSE)]. Citation: [CITATION.cff] (Zenodo archive: https://doi.org/10.5281/zenodo.25051752; article DOI to be added on publication).
+License: GPL-3.0-or-later ([LICENSE] (LICENSE)). Citation: [CITATION.cff] (CITATION.cff) (Zenodo archive: https://doi.org/10.5281/zenodo.25051752; article DOI to be added on publication).
 
 ## Contents
 
